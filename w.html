@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="ar">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>روابط التواصل — صفحة سريعة</title>
+  <style>
+    :root{--bg:#f7f7fb;--card:#fff;--accent:#0a66c2}
+    html,body{height:100%;margin:0;font-family:Segoe UI, Tahoma, Arial, sans-serif;background:var(--bg);color:#111}
+    .wrap{min-height:100%;display:flex;align-items:center;justify-content:center;padding:24px}
+    .card{background:var(--card);padding:28px;border-radius:14px;box-shadow:0 6px 20px rgba(20,20,50,0.08);text-align:center;width:100%;max-width:420px}
+    h1{margin:0 0 10px;font-size:20px}
+    p.small{margin:0 0 18px;color:#555}
+    .grid{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+    a.btn{display:inline-flex;flex-direction:column;align-items:center;justify-content:center;width:86px;height:86px;border-radius:12px;text-decoration:none;background:#f2f5fb;border:1px solid rgba(10,10,30,0.04);padding:8px;color:inherit}
+    a.btn svg{width:36px;height:36px}
+    a.label{font-size:12px;margin-top:8px;color:#222}
+    footer{margin-top:16px;font-size:12px;color:#666}
+    @media (max-width:420px){.card{padding:20px}.grid{gap:10px}a.btn{width:72px;height:72px}}
+
+    /* 🔥 تنسيق الصورة تحت الأيقونات */
+    .image-container {
+      margin-top: 25px;
+      display: flex;
+      justify-content: center;
+    }
+
+    .image-container img {
+      width: 100%;
+      max-width: 350px;
+      border-radius: 16px;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="card">
+      <h1>تابعني على</h1>
+      <p class="small">اضغط على أي أيقونة لفتح التطبيق أو الموقع</p>
+
+      <div class="grid">
+
+        <!-- Instagram -->
+        <a href="#" class="btn" data-app="instagram://user?username=fg__h4" data-web="https://instagram.com/fg__h4" onclick="openLink(event)" title="Instagram" aria-label="Instagram">
+          <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5z" fill="none" stroke="currentColor" stroke-width="1.2"/>
+            <path d="M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10z" fill="currentColor" opacity="0.95"/>
+            <circle cx="17.5" cy="6.5" r="1" fill="currentColor"/>
+          </svg>
+          <span class="label">Instagram</span>
+        </a>
+
+        <!-- Facebook -->
+        <a href="#" class="btn" data-app="https://www.facebook.com/share/19m2KRjZV6/" data-web="https://www.facebook.com/share/19m2KRjZV6/" onclick="openLink(event)" title="Facebook" aria-label="Facebook">
+          <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M22 12.1C22 6.48 17.52 2 11.9 2S1.8 6.48 1.8 12.1c0 4.96 3.64 9.06 8.39 9.88v-6.99H8.16v-2.89h2.03V9.35c0-2.01 1.2-3.12 3.03-3.12c.88 0 1.8.16 1.8.16v1.98h-1.01c-.99 0-1.3.62-1.3 1.25v1.5h2.22l-.35 2.89h-1.87v6.99c4.75-.82 8.39-4.92 8.39-9.88z" fill="currentColor"/>
+          </svg>
+          <span class="label">Facebook</span>
+        </a>
+
+        <!-- WhatsApp -->
+        <a href="#" class="btn" data-app="whatsapp://send?phone=967730742315" data-web="https://wa.me/967730742315" onclick="openLink(event)" title="WhatsApp" aria-label="WhatsApp">
+          <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M20.5 3.5A10.5 10.5 0 1 0 12 22a10.36 10.36 0 0 0 5.2-1.4L22 22l-1.1-4.8A10.5 10.5 0 0 0 20.5 3.5zM12 19.5a7.5 7.5 0 1 1 7.48-8.05" stroke="currentColor" stroke-width="1" fill="none"/>
+            <path d="M8.5 7.5c.5 1.5 1.8 2.5 2.8 3 .9.4 1.6.5 2.3.9.6.3 1.2.9 1.6 1.6.2.4.2.8 0 1.1l-.6 1.1c-.1.2-.4.3-.6.2-1.5-.6-3.5-1.7-5.1-3.2C7.6 11.8 6.9 9.5 8.5 7.5z" fill="currentColor"/>
+          </svg>
+          <span class="label">WhatsApp</span>
+        </a>
+
+        <!-- Telegram -->
+        <a href="#" class="btn" data-app="tg://resolve?domain=ahmed_alsadhi" data-web="https://t.me/ahmed_alsadhi" onclick="openLink(event)" title="Telegram" aria-label="Telegram">
+          <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M22 3L2 10.5 8.5 13l2.8 5.2L22 3z" fill="currentColor"/>
+          </svg>
+          <span class="label">Telegram</span>
+        </a>
+
+      </div>
+
+      <!-- 🔥 إضافة الصورة تحت الأيقونات -->
+      <div class="image-container">
+        <img src="IMG-20251122-WA0006.jpg" alt="صورة شخصية">
+      </div>
+
+      <footer>تم إعداد الصفحة وربط روابطك بالكامل</footer>
+    </div>
+  </div>
+
+  <script>
+      function openLink(e) {
+          e.preventDefault();
+          var el = e.currentTarget;
+          var appUri = el.dataset.app;
+          var webUrl = el.dataset.web;
+
+          window.location = appUri;
+
+          setTimeout(function () {
+              window.location = webUrl;
+          }, 800);
+      }
+  </script>
+</body>
+</html>
